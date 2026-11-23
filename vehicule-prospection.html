@@ -47,17 +47,9 @@
             <a class="button button-secondary" href="projets.html">Tous mes projets</a>
           </div>
         </div>
-        <figure class="rover-placeholder" aria-label="Emplacement réservé à une photographie réelle du véhicule">
-          <div class="rover-placeholder-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" focusable="false">
-              <rect x="5" y="9" width="38" height="30" rx="4"></rect>
-              <circle cx="17" cy="21" r="4"></circle>
-              <path d="m8 34 10-9 7 6 6-5 9 8"></path>
-            </svg>
-          </div>
-          <strong>Photographie du véhicule</strong>
-          <span>Emplacement réservé — photo du prototype à ajouter</span>
-          <figcaption>Aucune image générique n'est présentée comme une photo du véhicule réalisé.</figcaption>
+        <figure class="rover-project-photo rover-real-photo-hero">
+          <img src="assets/vehicule-prospection/photo-vehicule.png" alt="Véhicule robotisé à chenilles photographié sur une table, avec ses câbles et composants visibles">
+          <figcaption>Photographie du véhicule réalisée, fournie pour le portfolio.</figcaption>
         </figure>
       </section>
 
@@ -107,17 +99,7 @@
             <p>Développement de la partie logicielle exécutée sur le Raspberry Pi 4, en Java et en C, avec gestion des capteurs et des commandes du véhicule.</p>
           </article>
         </div>
-        <figure class="rover-placeholder rover-screenshot-placeholder" aria-label="Emplacement réservé à une capture de l'application Java">
-          <div class="rover-placeholder-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" focusable="false">
-              <rect x="5" y="8" width="38" height="27" rx="3"></rect>
-              <path d="M17 41h14M24 35v6M10 14h28"></path>
-              <circle cx="9.5" cy="11" r=".7"></circle>
-            </svg>
-          </div>
-          <strong>Capture de l'application Java</strong>
-          <span>Emplacement réservé — capture d'écran à ajouter</span>
-        </figure>
+        <p class="rover-no-screenshot"><strong>Capture non disponible.</strong> Aucune photo de l'application de pilotage n'a été conservée ; son développement est décrit ci-dessus.</p>
       </section>
 
       <section class="section" aria-labelledby="network-title">
@@ -156,18 +138,6 @@
           </div>
           <figcaption id="network-caption">Schéma fonctionnel des échanges décrits pour le projet.</figcaption>
         </figure>
-        <figure class="rover-placeholder rover-network-placeholder" aria-label="Emplacement réservé à une illustration complémentaire de l'architecture réseau">
-          <div class="rover-placeholder-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" focusable="false">
-              <rect x="5" y="7" width="14" height="12" rx="2"></rect>
-              <rect x="29" y="29" width="14" height="12" rx="2"></rect>
-              <rect x="29" y="7" width="14" height="12" rx="2"></rect>
-              <path d="M19 13h6a4 4 0 0 1 4 4v12M19 13h10"></path>
-            </svg>
-          </div>
-          <strong>Illustration réseau complémentaire</strong>
-          <span>Emplacement réservé — schéma ou capture à ajouter</span>
-        </figure>
       </section>
 
       <section class="section" aria-labelledby="motors-title">
@@ -200,27 +170,10 @@
           </div>
         </div>
         <p>J'ai réalisé le montage matériel associé à ma partie : installation et raccordement des composants, soudure des différents capteurs et intégration du Raspberry Pi 4. La communication avec les capteurs s'effectuait via I²C.</p>
-        <div class="rover-photo-grid">
-          <figure class="rover-placeholder">
-            <div class="rover-placeholder-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <rect x="8" y="8" width="32" height="32" rx="4"></rect>
-                <path d="M17 17h14v14H17zM3 16h5m32 0h5M3 24h5m32 0h5M3 32h5m32 0h5M16 3v5m8-5v5m8-5v5M16 40v5m8-5v5m8-5v5"></path>
-              </svg>
-            </div>
-            <strong>Montage électronique</strong>
-            <span>Emplacement réservé — photographie du montage à ajouter</span>
-          </figure>
-          <figure class="rover-placeholder">
-            <div class="rover-placeholder-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" focusable="false">
-                <path d="M7 25h34M11 25v10m8-10v10m10-10v10m8-10v10M8 35h32M14 13l7 7m13-7-7 7m-6 2 4 4m4-4-4 4"></path>
-                <circle cx="14" cy="12" r="3"></circle>
-                <circle cx="34" cy="12" r="3"></circle>
-              </svg>
-            </div>
-            <strong>Capteurs soudés</strong>
-            <span>Emplacement réservé — photographie des capteurs à ajouter</span>
+        <div class="rover-photo-grid rover-photo-grid-single">
+          <figure class="rover-project-photo">
+            <img src="assets/vehicule-prospection/photo-montage-electronique.png" alt="Vue rapprochée du montage électronique et des raccordements à l'intérieur du véhicule">
+            <figcaption>Photographie du montage électronique et de ses raccordements, fournie pour le portfolio.</figcaption>
           </figure>
         </div>
       </section>
@@ -261,8 +214,8 @@
         </div>
         <p class="rover-diagram-note">Schéma fonctionnel simplifié à partir des informations du projet ; les connexions internes exactes restent à confirmer.</p>
         <figure class="rover-reference-image rover-schema-reference">
-          <img src="assets/vehicule-prospection/schema-reference.png" alt="Schéma fonctionnel de référence montrant l'ordinateur, les échanges TCP et UDP, le Raspberry Pi 4 et les composants">
-          <figcaption>Schéma de référence fourni pour le projet ; il ne constitue pas un relevé vérifié des connexions internes du prototype.</figcaption>
+          <img src="assets/vehicule-prospection/schema-reseau-reference.png" alt="Capture du schéma fonctionnel : ordinateur, communication Wi-Fi en TCP et UDP, Raspberry Pi 4, capteurs, moteurs, données et webcam">
+          <figcaption>Capture du schéma fonctionnel fournie pour le projet. Les connexions internes exactes restent à confirmer.</figcaption>
         </figure>
       </section>
 
@@ -283,6 +236,10 @@
           <article class="rover-tech-card"><span aria-hidden="true">▤</span><h3>File Mapping</h3><p>Gestion et partage des valeurs du système</p></article>
           <article class="rover-tech-card"><span aria-hidden="true">3D</span><h3>CHAI3D</h3><p>Environnement de visualisation utilisé dans le projet</p></article>
         </div>
+        <figure class="rover-reference-image rover-chai3d-reference">
+          <img src="assets/vehicule-prospection/visualisation-chai3d.png" alt="Deux vues de visualisation CHAI3D d'un paysage, dont une avec des repères graphiques superposés" loading="lazy">
+          <figcaption>Planche de visualisation CHAI3D fournie pour le projet. Elle présente trois modes envisagés pour le flux d'images augmentées : écran de l'opérateur, smartphone dans un casque VR et diffusion UDP sur des postes distants. Ce document ne confirme pas que ces trois modes étaient opérationnels et ne montre pas l'application Java de pilotage.</figcaption>
+        </figure>
       </section>
 
       <section class="section rover-evolution" aria-labelledby="evolution-title">
