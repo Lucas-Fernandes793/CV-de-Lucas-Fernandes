@@ -1202,11 +1202,6 @@ main.container {
   margin-top: 20px;
 }
 
-.rover-photo-grid-single {
-  grid-template-columns: minmax(0, 600px);
-  justify-content: center;
-}
-
 .rover-photo-grid .rover-placeholder {
   min-height: 190px;
 }
