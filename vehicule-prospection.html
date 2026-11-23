@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Retour sur le projet BTS de véhicule robotisé de prospection de Lucas Fernandes : développement, réseau, moteurs et intégration matérielle.">
+  <title>Véhicule robotisé de prospection — Lucas Fernandes</title>
+  <link rel="stylesheet" href="styles.css?v=page-turn-7">
+  <script src="transitions.js?v=page-turn-6" defer></script>
+</head>
+<body>
+  <div class="page-sheet">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-name">Lucas Fernandes</span>
+          <span class="brand-role">Technicien informatique polyvalent</span>
+        </a>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <details class="nav-projects" open>
+            <summary>Projets</summary>
+            <div class="nav-projects-menu">
+              <a href="projets.html">Tous les projets</a>
+              <a href="vehicule-prospection.html" aria-current="page">Véhicule robotisé de prospection</a>
+            </div>
+          </details>
+          <a href="contact.html">Contact</a>
+          <a class="nav-download" href="https://mega.nz/file/OZIAjQ4A#cfQh172uoWcfrROmva_suBCvcrk56qc2sVlUr7eSLv0">Télécharger le CV</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container rover-page">
+      <section class="section page-intro rover-hero" aria-labelledby="rover-title">
+        <div class="rover-hero-copy">
+          <p class="eyebrow">Projet collectif · BTS Systèmes Numériques · 2024</p>
+          <h1 id="rover-title">Véhicule robotisé de prospection</h1>
+          <p>Un véhicule à chenilles imaginé pour explorer des terrains difficiles d'accès, en amont de futures implantations d'éoliennes. Réalisé en équipe de quatre étudiants, dans le cadre du BTS SN – Informatique et Réseaux.</p>
+          <div class="rover-hero-meta" aria-label="Contexte du projet">
+            <span>Raspberry Pi 4 embarqué</span>
+            <span>Équipe de 4 étudiants</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#realisations">Découvrir mes réalisations</a>
+            <a class="button button-secondary" href="projets.html">Tous mes projets</a>
+          </div>
+        </div>
+        <figure class="rover-placeholder" aria-label="Emplacement réservé à une photographie réelle du véhicule">
+          <div class="rover-placeholder-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false">
+              <rect x="5" y="9" width="38" height="30" rx="4"></rect>
+              <circle cx="17" cy="21" r="4"></circle>
+              <path d="m8 34 10-9 7 6 6-5 9 8"></path>
+            </svg>
+          </div>
+          <strong>Photographie du véhicule</strong>
+          <span>Emplacement réservé — photo du prototype à ajouter</span>
+          <figcaption>Aucune image générique n'est présentée comme une photo du véhicule réalisé.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section rover-overview" aria-labelledby="overview-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">01 · Le projet</p>
+            <h2 id="overview-title">Explorer des terrains difficiles d'accès</h2>
+          </div>
+        </div>
+        <p>Le projet consistait à concevoir un véhicule robotisé à chenilles pour prospecter des terrains en vue de potentielles implantations d'éoliennes. Le Raspberry Pi 4 assurait le rôle d'ordinateur embarqué. Le travail a été réalisé collectivement ; les éléments ci-dessous distinguent ma contribution personnelle du contexte d'équipe.</p>
+      </section>
+
+      <section class="section rover-personal" id="realisations" aria-labelledby="personal-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">02 · Ma contribution</p>
+            <h2 id="personal-title">Mes réalisations personnelles</h2>
+          </div>
+          <span class="rover-personal-badge">Développement et montage de ma partie</span>
+        </div>
+        <p>J'ai développé le code de ma partie et réalisé le montage matériel correspondant. Le projet global étant collectif, cette page présente uniquement ce que j'ai personnellement pris en charge.</p>
+        <ul class="rover-contribution-list">
+          <li>Application Java de pilotage sur ordinateur</li>
+          <li>Programme embarqué sur le Raspberry Pi 4, en Java et en C</li>
+          <li>Communication avec les capteurs et gestion des commandes</li>
+          <li>Montage des composants et soudure des capteurs de ma partie</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="development-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">03 · Logiciel</p>
+            <h2 id="development-title">Développement informatique</h2>
+          </div>
+        </div>
+        <div class="rover-two-column">
+          <article class="rover-card">
+            <span class="rover-card-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Application de pilotage</h3>
+            <p>Développement en Java de l'application exécutée sur l'ordinateur pour envoyer les commandes de déplacement et recevoir les informations du véhicule.</p>
+          </article>
+          <article class="rover-card">
+            <span class="rover-card-icon" aria-hidden="true">Pi</span>
+            <h3>Programme embarqué</h3>
+            <p>Développement de la partie logicielle exécutée sur le Raspberry Pi 4, en Java et en C, avec gestion des capteurs et des commandes du véhicule.</p>
+          </article>
+        </div>
+        <figure class="rover-placeholder rover-screenshot-placeholder" aria-label="Emplacement réservé à une capture de l'application Java">
+          <div class="rover-placeholder-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false">
+              <rect x="5" y="8" width="38" height="27" rx="3"></rect>
+              <path d="M17 41h14M24 35v6M10 14h28"></path>
+              <circle cx="9.5" cy="11" r=".7"></circle>
+            </svg>
+          </div>
+          <strong>Capture de l'application Java</strong>
+          <span>Emplacement réservé — capture d'écran à ajouter</span>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="network-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">04 · Réseau</p>
+            <h2 id="network-title">Communication Wi-Fi : TCP et UDP</h2>
+          </div>
+        </div>
+        <p>La liaison entre l'ordinateur de pilotage et le Raspberry Pi 4 utilisait le Wi-Fi. Les échanges étaient répartis entre deux protocoles selon leur usage.</p>
+        <div class="rover-protocol-grid">
+          <article class="rover-protocol rover-protocol-tcp">
+            <span class="rover-protocol-label">TCP · Commandes</span>
+            <h3>Ordinateur <span aria-hidden="true">→</span> Raspberry Pi 4</h3>
+            <p>Transmission des commandes de déplacement : avancer, tourner, arrêter et modifier le rapport cyclique PWM.</p>
+          </article>
+          <article class="rover-protocol rover-protocol-udp">
+            <span class="rover-protocol-label">UDP · Flux et télémétrie</span>
+            <h3>Raspberry Pi 4 <span aria-hidden="true">→</span> Ordinateur</h3>
+            <p>Transmission du flux vidéo de la webcam et des données de télémétrie.</p>
+          </article>
+        </div>
+        <figure class="rover-flow" aria-labelledby="network-caption">
+          <div class="rover-flow-node">
+            <strong>Ordinateur</strong>
+            <span>Application Java</span>
+          </div>
+          <div class="rover-flow-links" aria-label="Échanges Wi-Fi">
+            <div class="rover-flow-link rover-flow-link-tcp"><span>TCP</span><span>Commandes de déplacement</span></div>
+            <div class="rover-flow-link rover-flow-link-udp"><span>UDP</span><span>Vidéo webcam et télémétrie</span></div>
+            <span class="rover-wifi-label">Liaison Wi-Fi</span>
+          </div>
+          <div class="rover-flow-node">
+            <strong>Raspberry Pi 4</strong>
+            <span>Système embarqué</span>
+          </div>
+          <figcaption id="network-caption">Schéma fonctionnel des échanges décrits pour le projet.</figcaption>
+        </figure>
+        <figure class="rover-placeholder rover-network-placeholder" aria-label="Emplacement réservé à une illustration complémentaire de l'architecture réseau">
+          <div class="rover-placeholder-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false">
+              <rect x="5" y="7" width="14" height="12" rx="2"></rect>
+              <rect x="29" y="29" width="14" height="12" rx="2"></rect>
+              <rect x="29" y="7" width="14" height="12" rx="2"></rect>
+              <path d="M19 13h6a4 4 0 0 1 4 4v12M19 13h10"></path>
+            </svg>
+          </div>
+          <strong>Illustration réseau complémentaire</strong>
+          <span>Emplacement réservé — schéma ou capture à ajouter</span>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="motors-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">05 · Mobilité</p>
+            <h2 id="motors-title">Gestion des moteurs et des chenilles</h2>
+          </div>
+        </div>
+        <div class="rover-two-column rover-motor-layout">
+          <div>
+            <p>Les deux chenilles étaient commandées pour faire avancer le véhicule ou le faire tourner. En ligne droite, un réglage global du rapport cyclique PWM permettait d'harmoniser leur vitesse. Pour effectuer un virage plus serré, les chenilles étaient commandées dans des sens opposés.</p>
+            <ul class="rover-detail-list">
+              <li><strong>Déplacement rectiligne :</strong> réglage global du rapport cyclique pour harmoniser les vitesses.</li>
+              <li><strong>Virage serré :</strong> commande des chenilles en sens opposés.</li>
+            </ul>
+          </div>
+          <figure class="rover-reference-image">
+            <img src="assets/vehicule-prospection/illustration-chenilles.jpg" alt="Schéma illustrant les chenilles d'un véhicule et les directions de déplacement et de virage">
+            <figcaption>Schéma de référence fourni : il illustre le mouvement des chenilles, mais ce n'est pas le visuel original du prototype.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="hardware-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">06 · Intégration</p>
+            <h2 id="hardware-title">Électronique et montage matériel</h2>
+          </div>
+        </div>
+        <p>J'ai réalisé le montage matériel associé à ma partie : installation et raccordement des composants, soudure des différents capteurs et intégration du Raspberry Pi 4. La communication avec les capteurs s'effectuait via I²C.</p>
+        <div class="rover-photo-grid">
+          <figure class="rover-placeholder">
+            <div class="rover-placeholder-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" focusable="false">
+                <rect x="8" y="8" width="32" height="32" rx="4"></rect>
+                <path d="M17 17h14v14H17zM3 16h5m32 0h5M3 24h5m32 0h5M3 32h5m32 0h5M16 3v5m8-5v5m8-5v5M16 40v5m8-5v5m8-5v5"></path>
+              </svg>
+            </div>
+            <strong>Montage électronique</strong>
+            <span>Emplacement réservé — photographie du montage à ajouter</span>
+          </figure>
+          <figure class="rover-placeholder">
+            <div class="rover-placeholder-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" focusable="false">
+                <path d="M7 25h34M11 25v10m8-10v10m10-10v10m8-10v10M8 35h32M14 13l7 7m13-7-7 7m-6 2 4 4m4-4-4 4"></path>
+                <circle cx="14" cy="12" r="3"></circle>
+                <circle cx="34" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <strong>Capteurs soudés</strong>
+            <span>Emplacement réservé — photographie des capteurs à ajouter</span>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="architecture-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">07 · Vue d'ensemble</p>
+            <h2 id="architecture-title">Architecture technique</h2>
+          </div>
+        </div>
+        <div class="rover-architecture" role="group" aria-label="Schéma fonctionnel de l'architecture du véhicule">
+          <div class="rover-architecture-node">
+            <span class="rover-architecture-tag">Pilotage</span>
+            <strong>Ordinateur</strong>
+            <span>Application Java</span>
+          </div>
+          <div class="rover-architecture-bridge">
+            <span>Wi-Fi</span>
+            <span class="rover-architecture-arrow" aria-hidden="true">↔</span>
+            <span>TCP commandes · UDP vidéo et télémétrie</span>
+          </div>
+          <div class="rover-architecture-node rover-architecture-main">
+            <span class="rover-architecture-tag">Embarqué</span>
+            <strong>Raspberry Pi 4</strong>
+            <span>Programmes Java et C</span>
+          </div>
+          <div class="rover-architecture-branches" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="rover-architecture-components">
+            <article><strong>Capteurs</strong><span>I²C</span></article>
+            <article><strong>Moteurs</strong><span>Chenilles · PWM</span></article>
+            <article><strong>Données</strong><span>File Mapping</span></article>
+          </div>
+          <div class="rover-architecture-camera">
+            <strong>Webcam</strong>
+            <span>Flux vidéo transmis en UDP</span>
+          </div>
+        </div>
+        <p class="rover-diagram-note">Schéma fonctionnel simplifié à partir des informations du projet ; les connexions internes exactes restent à confirmer.</p>
+        <figure class="rover-reference-image rover-schema-reference">
+          <img src="assets/vehicule-prospection/schema-reference.png" alt="Schéma fonctionnel de référence montrant l'ordinateur, les échanges TCP et UDP, le Raspberry Pi 4 et les composants">
+          <figcaption>Schéma de référence fourni pour le projet ; il ne constitue pas un relevé vérifié des connexions internes du prototype.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="technologies-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">08 · Outils et protocoles</p>
+            <h2 id="technologies-title">Technologies utilisées</h2>
+          </div>
+        </div>
+        <div class="rover-tech-grid">
+          <article class="rover-tech-card"><span aria-hidden="true">&lt;/&gt;</span><h3>Java</h3><p>Application de pilotage et programme embarqué</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">{ }</span><h3>C</h3><p>Programme embarqué</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">Pi</span><h3>Raspberry Pi 4</h3><p>Ordinateur embarqué</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">↔</span><h3>TCP / UDP</h3><p>Commandes, vidéo et télémétrie sur Wi-Fi</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">I²C</span><h3>I²C</h3><p>Communication avec les capteurs</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">PWM</span><h3>PWM</h3><p>Réglage du rapport cyclique des moteurs</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">▤</span><h3>File Mapping</h3><p>Gestion et partage des valeurs du système</p></article>
+          <article class="rover-tech-card"><span aria-hidden="true">3D</span><h3>CHAI3D</h3><p>Environnement de visualisation utilisé dans le projet</p></article>
+        </div>
+      </section>
+
+      <section class="section rover-evolution" aria-labelledby="evolution-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">09 · Piste de travail</p>
+            <h2 id="evolution-title">Évolution envisagée : pilotage haptique</h2>
+          </div>
+          <span class="rover-status">Non finalisée · non opérationnelle</span>
+        </div>
+        <div class="rover-two-column rover-evolution-layout">
+          <div>
+            <p>Le projet prévoyait d'étudier une évolution vers un pilotage à distance à l'aide de bras robotisés et de dispositifs haptiques à trois axes. Cette piste n'a pas été finalisée et ne constitue pas une fonctionnalité du véhicule.</p>
+            <p class="rover-evolution-note"><strong>À retenir :</strong> il s'agit d'une évolution envisagée, et non d'un système de pilotage réalisé ou opérationnel.</p>
+          </div>
+          <figure class="rover-reference-image rover-haptic-image">
+            <img src="assets/vehicule-prospection/concept-bras-haptique.jpg" alt="Illustration de principe d'un bras articulé avec une manette, associée à la piste d'évolution haptique">
+            <figcaption>Illustration de référence fournie pour la piste haptique ; ce n'est pas l'installation originale et cette évolution n'a pas été finalisée.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section rover-conclusion" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <div>
+            <p class="rover-kicker">10 · Bilan</p>
+            <h2 id="skills-title">Compétences mobilisées</h2>
+          </div>
+        </div>
+        <p>Ce projet m'a permis de mettre en pratique le développement logiciel en lien avec un système embarqué, la communication réseau, la commande de moteurs et l'intégration électronique. Le travail en équipe m'a également confronté à la nécessité de coordonner des parties logicielles et matérielles autour d'un même objectif.</p>
+        <ul class="rover-skill-list">
+          <li>Programmation Java et C</li>
+          <li>Communication TCP / UDP</li>
+          <li>Systèmes embarqués</li>
+          <li>Bus I²C et montage électronique</li>
+          <li>Commande moteur par PWM</li>
+          <li>Travail en équipe</li>
+        </ul>
+        <a class="link-arrow rover-back-link" href="projets.html">Retour aux projets <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer class="container site-footer">
+      <p>© 2026 Lucas Fernandes</p>
+      <p><a href="mailto:lucas.fernandes260002@gmail.com">Me contacter</a></p>
+    </footer>
+  </div>
+</body>
+</html>
