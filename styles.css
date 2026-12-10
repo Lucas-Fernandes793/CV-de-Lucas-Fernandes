@@ -1008,6 +1008,24 @@ main.container {
   color: var(--accent-strong);
 }
 
+.section .project-card .contact-phone {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-strong);
+  font: inherit;
+  cursor: pointer;
+}
+
+.section .project-card .contact-phone:hover {
+  text-decoration: underline;
+}
+
+.section .project-card .contact-phone:focus-visible {
+  outline: 3px solid #8da7f5;
+  outline-offset: 3px;
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
